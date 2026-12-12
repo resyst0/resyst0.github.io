@@ -1,0 +1,145 @@
+:root {
+  --zemin: #f7f3ec;
+  --kart: #ffffffcc;
+  --yazi: #2b2623;
+  --soluk: #6f665f;
+  --vurgu: #a0332d;
+  --cizgi: #ddd3c4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--zemin);
+  color: var(--yazi);
+  line-height: 1.6;
+}
+
+.ust {
+  background: var(--vurgu);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.ust h1 {
+  font-size: 2.6rem;
+  letter-spacing: 0.02em;
+}
+
+.ust p {
+  margin-top: 0.5rem;
+  opacity: 0.85;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.kategori {
+  margin-bottom: 2.5rem;
+}
+
+.kategori h2 {
+  font-size: 1.6rem;
+  color: var(--vurgu);
+  border-bottom: 2px solid var(--vurgu);
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.urun {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  background: var(--kart);
+  border: 1px solid var(--cizgi);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.urun h3 {
+  font-size: 1.15rem;
+}
+
+.urun p {
+  max-width: 52ch;
+  color: var(--soluk);
+  font-size: 0.95rem;
+  margin-top: 0.2rem;
+}
+
+.kalori {
+  font-weight: bold;
+  white-space: nowrap;
+  color: var(--vurgu);
+}
+
+.etiket {
+  display: inline-block;
+  margin-top: 0.4rem;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.8rem;
+  border: 1px solid var(--cizgi);
+  border-radius: 999px;
+  color: var(--soluk);
+}
+
+footer {
+  text-align: center;
+  color: var(--soluk);
+  font-size: 0.9rem;
+  padding: 1.5rem 1rem 2.5rem;
+}
+
+@media (max-width: 480px) {
+  .ust h1 {
+    font-size: 2rem;
+  }
+}
+
+/* Kategori menüsü */
+html {
+  scroll-behavior: smooth;
+}
+
+.menu-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding: 0.7rem 1rem;
+  background: var(--zemin);
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.menu-nav a {
+  flex: none;
+  padding: 0.3rem 0.9rem;
+  border: 1px solid var(--vurgu);
+  border-radius: 999px;
+  color: var(--vurgu);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.menu-nav a:hover,
+.menu-nav a:focus-visible {
+  background: var(--vurgu);
+  color: #fff;
+}
+
+.kategori {
+  scroll-margin-top: 4rem;
+}
